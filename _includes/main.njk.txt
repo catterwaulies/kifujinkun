@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+   <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>{{ title }} | Kifujin-kun-san</title>
+      <link href="/mestyle.css" rel="stylesheet" type="text/css" media="all">
+   </head>
+   <body style="background-image: url('HERE'); background-size: 600px 600px;">
+      <!-- IN container start -->
+      <div class="container">
+      <!-- header -->
+      <div id="flex">
+         <div class="header"></div>
+         <div id="main">
+            <div class="flex-container">
+            {{ content | safe }}
+            </div>
+            </div>
+            </div>
+            </div>

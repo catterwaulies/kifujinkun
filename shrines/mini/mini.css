@@ -1,0 +1,145 @@
+frameset, body {
+  background: #111;
+  margin: 0 auto;
+  background-attachment: ;
+  font-family: "Verdana";
+  font-size: 15px;
+  color: ;
+  margin: ;
+}
+
+body,
+frameset,
+html,
+#container {
+  height: 100%;
+}
+
+ {
+  box-sizing: border-box;
+}
+
+#container {
+  max-width: 960px;
+  margin: auto;
+  padding-left: 200px;
+}
+
+.flex-container {
+  display: flex;
+  height: auto;
+  justify-content: space-evenly;
+  align-items: stretch;
+  gap: 0px 25px;
+}
+
+#flex {
+  display: flex;
+  gap: 5px 5px;
+  flex-direction: column;
+  align-items: flex-start;
+  margin: 0 auto;
+}
+
+#main {
+  background-color: rgba(0, 0, 0, 1);
+  /*font*/
+  color: #fff;
+  height: auto;
+  max-width: 1260px;
+  margin: 30px auto;
+  padding: 15px 15px 15px 15px;
+  order: 2;
+  /*border-style: double;
+  border-radius: 15px;
+  border-color: green;*/
+}
+
+/* NAVIS */
+
+.lsidenav {
+  height: auto;
+  max-width: 250px;
+  margin: 30px auto;
+  background-color: #fff;
+  overflow-x: hidden;
+  padding: 10px 10px 10px 10px;
+  z-index: 100;
+  order: 1;
+  /*border-style: double;
+  border-radius: 15px;
+  border-color: green;*/
+}
+
+.rsidenav {
+  height: auto;
+  max-width: 250px;
+  margin: 30px auto;
+  background-color: #fff;
+  overflow-x: hidden;
+  padding: 10px 10px 10px 10px;
+  order: 3;
+  z-index: 100;
+  /*border-style: double;
+  border-radius: 15px;
+  border-color: green;*/
+}
+/* END */
+
+/* FLOATING IMGS */
+.lfloat {
+  margin: 0 auto;
+  max-height: 100%;
+  width: auto;
+  order: 1;
+}
+
+.rfloat {
+  margin: 0 auto;
+  max-height: 100%;
+  width: auto;
+  order: 3;
+}
+/* END */
+
+/* TEXT */
+h1 {
+  font-size: 22px;
+  color: #fff;
+}
+
+h2 {
+  font-size: 20px;
+  color: #fff;
+}
+
+h3 {
+  font-size: 18px;
+  color: #fff;
+}
+
+hr {
+  width: auto;
+  height: 1px;
+  color: #fff;
+  margin: 0 auto;
+}
+
+a:link {
+  color: #blue;
+  font-size: 16px;
+  text-decoration: underline bold;
+}
+
+a:hover {
+  color: orange;
+  font-size: 16px;
+  text-decoration-line: underline bold;
+}
+
+a:visited {
+  color: purp;
+  font-size: 16px;
+  text-decoration-line: line-through;
+}
+/* END */
