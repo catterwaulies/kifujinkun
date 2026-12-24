@@ -1,100 +1,195 @@
-<!DOCTYPE html>
+<!doctype html>
 <html>
+  <head>
+    <title>.</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="/mestyle.css" rel="stylesheet" type="text/css" media="all" />
+  </head>
+  <!-- jukebox-->
+  <style>
+    .jukebox {
+      position: relative;
+    }
+    .jukebox ul {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 0px;
+    }
+    .jukebox:hover ul,
+    .activate:focus + ul,
+    .jukebox:focus-within > ul {
+      display: inline-block;
+    }
+  </style>
 
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link href="/mestyle.css" rel="stylesheet" type="text/css" media="all">
-</head>
-<!-- jukebox-->
-<style>.jukebox {
-   position: relative;}
- .jukebox ul {
-   display: none;
-   position: absolute;
-   top: 100%;
-   left: 0px;}
- .jukebox:hover ul, .activate:focus + ul, .jukebox:focus-within > ul {
-   display: inline-block;}
-</style>
+  <script>
+    function stopmusic() {
+      var y = document.getElementsByTagName("audio");
+      for (var j = 0; j < y.length; j++) {
+        y[j].pause();
+      }
 
-   <script>
-      function stopmusic() {
-         var y = document.getElementsByTagName('audio');
-         for(var j=0; j<y.length; j++) {
-            y[j].pause();}
-         
-         document.getElementById('marq').innerHTML = 'no music is playing';}
-            
-      function playsong() {
-         var y = document.getElementsByTagName('audio');
-         for(var j=0; j<y.length; j++) {
-            y[j].pause();}
-         var songvalue = event.target.value;
-         document.getElementsByTagName('audio')[songvalue].currentTime = 0;
-         document.getElementsByTagName('audio')[songvalue].play();
-         
-         document.getElementById('marq').innerHTML = event.target.title;}
-    </script>
+      document.getElementById("marq").innerHTML = "no music is playing";
+    }
 
-<!-- <img src="/assets/new.gif"> -->
-      <body><div id="flex-container">
+    function playsong() {
+      var y = document.getElementsByTagName("audio");
+      for (var j = 0; j < y.length; j++) {
+        y[j].pause();
+      }
+      var songvalue = event.target.value;
+      document.getElementsByTagName("audio")[songvalue].currentTime = 0;
+      document.getElementsByTagName("audio")[songvalue].play();
 
+      document.getElementById("marq").innerHTML = event.target.title;
+    }
+  </script>
+
+  <!-- <img src="//assets/new.gif"> -->
+  <body>
+    <div id="flex-container">
       <div class="sidenav">
-            <center>
-<!--jukebox actual-->
-   <div class="jukebox">
-      <button class="activate" style="background-color: transparent; border:none;"><img src="/decor/cd4.gif" title="Jukebox!"></button>
-       <ul>
-        <button onclick="stopmusic()" >stop music</button>
-        
-        <li><button value="0" onclick="playsong()">Japan - Quiet Life	
-          <audio><source src="https://files.catbox.moe/i0jo0k.mp3" type="audio/mp3"></audio>
-        </button></li>
-        <li><button value="1" onclick="playsong()">PLOK! - Akrillic
-          <audio><source src="https://files.catbox.moe/4qy21n.mp3" type="audio/mp3"></audio>
-        </button></li>
-        <li><button value="2" onclick="playsong()">YU-NO - Touch
-          <audio><source src="https://files.catbox.moe/gjdclw.mp3" type="audio/mp3"></audio>
-        </button></li>
-        <li><button value="3" onclick="playsong()">Red Vox - Tired of Love
-          <audio><source src="https://files.catbox.moe/mnki1j.mp3" type="audio/mp3"></audio>
-        </button></li>
-        <li><button value="4" onclick="playsong()">The Midnight - Days of Thunder
-          <audio><source src="https://files.catbox.moe/3lpemu.mp3" type="audio/mp3"></audio>
-        </button></li>
-       </ul>
-       
-       <script>
-         var y = document.getElementsByTagName('audio');
-         for(var j=0; j<y.length; j++) {
-           y[j].onended = function() {
-             document.getElementById('marq').innerHTML = 'pick a song!';};}
-       </script></div><p></p>
-           
-     <img src="/bestondesktop.gif" style="height:31px; width:88px;">
-            <br><sub>Best viewed with the font 'Century Gothic' installed</sub></center><p>
-               ▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲<br>
-            <hr>
-            ▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
-            <p>
-               <a href="/" target="_top"><img src="/navi/home.png" onmouseover="this.src='/navi/home h.png'" onmouseout="this.src='/navi/home.png'"></a><br>
-               <a href="/webmaster" target="MAINframe" src="/MAINframe"><img src="/navi/about.png" onmouseover="this.src='/navi/about h.png'" onmouseout="this.src='/navi/about.png'"></a><br>
-               <a href="/collectland" target="MAINframe"><img src="/navi/collection.png" onmouseover="this.src='/navi/collection h.png'" onmouseout="this.src='/navi/collection.png'"></a><img src="/assets/new.gif" height="20px"><br>  	  
-               <a href="/music" target="MAINframe"><img src="/navi/music.png" onmouseover="this.src='/navi/music h.png'" onmouseout="this.src='/navi/music.png'"></a><br>
-               <a href="/webbedsites" target="MAINframe"><img src="/navi/cool links.png" onmouseover="this.src='/navi/cool links h.png'" onmouseout="this.src='/navi/cool links.png'"></a><br>
-               <a href="/shrinesland" target="MAINframe"><img src="/navi/shrines.png" onmouseover="this.src='/navi/shrines h.png'" onmouseout="this.src='/navi/shrines.png'"></a><br>
-               <a href="/yaoi" target="MAINframe"><img src="/navi/yaoi.png" onmouseover="this.src='/navi/yaoi h.png'" onmouseout="this.src='/navi/yaoi.png'"></a><img src="/assets/new.gif"><br>
-               <a href="/miscland" target="MAINframe"><img src="/navi/misc.png" onmouseover="this.src='/navi/misc h.png'" onmouseout="this.src='/navi/misc.png'"></a><img src="/assets/new.gif"><br>
-            <p>▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲
-            <hr>
-            ▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
-            <p>
+        <center>
+          <!--jukebox actual-->
+          <div class="jukebox">
+            <button class="activate" style="background-color: transparent; border: none">
+              <img src="/assets/decor/cd4.gif" title="Jukebox!" />
+            </button>
+            <ul>
+              <button onclick="stopmusic()">stop music</button>
 
-      <div class="footer">
-               Kifujin-kun © 2022 - 2025<br><img src="/decor/pinkstar.gif"> <a href="https://neocities.org/site/kifujinkun">neocities profile</a> <img src="/decor/Star.gif">  <a href="https://kifujinkun.123guestbook.com/" target="
-               MAINframe">contact</a> <img src="/decor/Star.gif"> <a href="/credits" target="MAINframe">credits</a> <img src="/decor/Star.gif"> <a href="/sitemap" target="MAINframe">sitemap</a> <img src="/decor/pinkstar.gif">
-            </div></div></div></div>
-</body>
+              <li>
+                <button value="0" onclick="playsong()">
+                  Japan - Quiet Life
+                  <audio>
+                    <source src="https://files.catbox.moe/i0jo0k.mp3" type="audio/mp3" />
+                  </audio>
+                </button>
+              </li>
+              <li>
+                <button value="1" onclick="playsong()">
+                  PLOK! - Akrillic
+                  <audio>
+                    <source src="https://files.catbox.moe/4qy21n.mp3" type="audio/mp3" />
+                  </audio>
+                </button>
+              </li>
+              <li>
+                <button value="2" onclick="playsong()">
+                  YU-NO - Touch
+                  <audio>
+                    <source src="https://files.catbox.moe/gjdclw.mp3" type="audio/mp3" />
+                  </audio>
+                </button>
+              </li>
+              <li>
+                <button value="3" onclick="playsong()">
+                  Red Vox - Tired of Love
+                  <audio>
+                    <source src="https://files.catbox.moe/mnki1j.mp3" type="audio/mp3" />
+                  </audio>
+                </button>
+              </li>
+              <li>
+                <button value="4" onclick="playsong()">
+                  The Midnight - Days of Thunder
+                  <audio>
+                    <source src="https://files.catbox.moe/3lpemu.mp3" type="audio/mp3" />
+                  </audio>
+                </button>
+              </li>
+            </ul>
 
+            <script>
+              var y = document.getElementsByTagName("audio");
+              for (var j = 0; j < y.length; j++) {
+                y[j].onended = function () {
+                  document.getElementById("marq").innerHTML = "pick a song!";
+                };
+              }
+            </script>
+          </div>
+          <p></p>
+
+          <img src="/bestondesktop.gif" style="height: 31px; width: 88px" />
+          <br /><sub>Best viewed with the font 'Century Gothic' installed</sub>
+        </center>
+        <p></p>
+        ▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲<br />
+        <hr />
+        ▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+        <p></p>
+        <a href="/" target="_top"
+          ><img
+            src="/assets/navi/home.png"
+            onmouseover="this.src = '/assets/navi/home h.png'"
+            onmouseout="this.src = '/assets/navi/home.png'" /></a
+        ><br />
+        <a href="/webmaster" target="MAINframe" src="/MAINframe"
+          ><img
+            src="/assets/navi/about.png"
+            onmouseover="this.src = '/assets/navi/about h.png'"
+            onmouseout="this.src = '/assets/navi/about.png'" /></a
+        ><br />
+        <a href="/collectland" target="MAINframe"
+          ><img
+            src="/assets/navi/collection.png"
+            onmouseover="this.src = '/assets/navi/collection h.png'"
+            onmouseout="this.src = '/assets/navi/collection.png'" /></a
+        ><img src="/assets/new.gif" height="20px" /><br />
+        <a href="/music" target="MAINframe"
+          ><img
+            src="/assets/navi/music.png"
+            onmouseover="this.src = '/assets/navi/music h.png'"
+            onmouseout="this.src = '/assets/navi/music.png'" /></a
+        ><br />
+        <a href="/webbedsites" target="MAINframe"
+          ><img
+            src="/assets/navi/cool links.png"
+            onmouseover="this.src = '/assets/navi/cool links h.png'"
+            onmouseout="this.src = '/assets/navi/cool links.png'" /></a
+        ><br />
+        <a href="/shrinesland" target="MAINframe"
+          ><img
+            src="/assets/navi/shrines.png"
+            onmouseover="this.src = '/assets/navi/shrines h.png'"
+            onmouseout="this.src = '/assets/navi/shrines.png'" /></a
+        ><br />
+        <a href="/yaoi" target="MAINframe"
+          ><img
+            src="/assets/navi/yaoi.png"
+            onmouseover="this.src = '/assets/navi/yaoi h.png'"
+            onmouseout="this.src = '/assets/navi/yaoi.png'" /></a
+        ><img src="/assets/new.gif" /><br />
+        <a href="/miscland" target="MAINframe"
+          ><img
+            src="/assets/navi/misc.png"
+            onmouseover="this.src = '/assets/navi/misc h.png'"
+            onmouseout="this.src = '/assets/navi/misc.png'" /></a
+        ><img src="/assets/new.gif" /><br />
+        <p></p>
+        ▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲
+        <hr />
+        ▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+        <p></p>
+
+        <div class="footer">
+          Kifujin-kun © 2022 - 2026<br /><img src="/assets/decor/pinkstar.gif" />
+          <a href="https://neocities.org/site/kifujinkun">neocities profile</a>
+          <img src="/assets/decor/Star.gif" />
+          <a
+            href="https://kifujinkun.123guestbook.com/"
+            target="
+               MAINframe"
+            >contact</a
+          >
+          <img src="/assets/decor/Star.gif" /> <a href="/credits" target="MAINframe">credits</a>
+          <img src="/assets/decor/Star.gif" /> <a href="/sitemap" target="MAINframe">sitemap</a>
+          <img src="/assets/decor/pinkstar.gif" />
+        </div>
+      </div>
+    </div>
+  </body>
 </html>

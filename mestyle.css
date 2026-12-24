@@ -1,11 +1,11 @@
 body {
-background: #000;
-height: 100%;
-margin: 0;
-background-attachment: fixed;
-font-family: 'Century Gothic', serif;
-font-size: 14px;
-color: #fff;
+  background: #000;
+  height: 100%;
+  margin: 0;
+  background-attachment: fixed;
+  font-family: "Century Gothic", serif;
+  font-size: 14px;
+  color: #fff;
 }
 
 /*.frameset {
@@ -15,7 +15,7 @@ color: #fff;
 } */
 
 * {
-box-sizing: border-box;
+  box-sizing: border-box;
 }
 
 /* the ENTIRE page of the site. things can be in or out of it ya */
@@ -30,68 +30,71 @@ box-sizing: border-box;
   height: auto;
   justify-content: space-evenly;
   align-items: flex-start;
+  column-gap: 15px;
 }
 
 .header {
-  padding: 5px 5px 5px 5px;
+  padding: 20px 5px 5px 5px;
 }
 
 .footer {
   padding: 5px 5px 5px 5px;
-  background-color: rgba(0,0,0,0.5);
+  background-color: rgba(0, 0, 0, 0.5);
   color: #fff;
   text-align: center;
   margin-top: auto;
-}  
+}
 
 /* text */
 strong {
-font-family: 'Century Gothic', sans-serif;
-color: #e700ff;
-text-decoration: strong;
+  font-family: "Century Gothic", sans-serif;
+  color: #e700ff;
+  font-weight: bold;
 }
 
 h1 {
-font-family: 'Century Gothic', sans-serif;
-font-size: 22px;
-color: #6add38;
-padding: 1px;
+  font-family: "Century Gothic", sans-serif;
+  font-size: 22px;
+  color: #6add38;
+  padding: 1px;
 }
 
 h2 {
-font-family: 'Century Gothic', sans-serif;
-font-size: 20px;
-color: #ff00f7;
+  font-family: "Century Gothic", sans-serif;
+  font-size: 20px;
+  color: #ff00f7;
 }
 
 h3 {
-font-family: 'Century Gothic', sans-serif;
-font-size: 18px;
-color: #ff00f7;
+  font-family: "Century Gothic", sans-serif;
+  font-size: 18px;
+  color: #ff00f7;
 }
 
 hr {
- width: 100%;
- height: 1px;
- color: #ff00f7;
+  width: 100%;
+  height: 1px;
+  color: #ff00f7;
 }
 
 a:link {
-color: #00ff04;
-font-size: 16px;
-text-decoration: underline bold;
+  color: #00ff04;
+  font-size: 16px;
+  text-decoration: underline;
+  font-weight: bold;
 }
 
 a:hover {
-color: #fff;
-font-size: 16px;
-text-decoration-line: underline bold;
+  color: #fff;
+  font-size: 16px;
+  text-decoration: underline;
+  font-weight: bold;
 }
 
 a:visited {
-color: #ff00f7;
-font-size: 16px;
-text-decoration-line: line-through;
+  color: #ff00f7;
+  font-size: 16px;
+  text-decoration-line: line-through;
 }
 /* end text */
 
@@ -102,53 +105,61 @@ text-decoration-line: line-through;
   justify-content: space-around;
   align-items: center;
   margin-left: 30px;
-  }
+}
 
 /* boxes n shit */
 #main {
-  background-color: rgba(0,0,0,.7);
+  background-color: rgba(0, 0, 0, 0.7);
   color: #fff;
   height: auto;
   width: 1200px;
   margin: 10px 10px 10px 10px;
-  padding: 5px 5px 5px 5px;
-  align-items: ;
+  padding: 10px 5px 5px 5px;
+  border-radius: 20px;
 }
 
 #main2 {
-  background-color: rgba(0,0,0,.7);
+  background-color: rgba(0, 0, 0, 0.7);
   color: #fff;
   height: auto;
   width: 1200px;
   margin: 10px 10px 10px 10px;
   padding: 5px 5px 5px 5px;
-  align-items: ;
+  border-radius: 20px;
 }
 
 .normbox {
   width: auto;
   height: auto;
   background: transparent;
-  overflow; auto;
+  overflow: auto;
 }
 
 .scrollbox {
-width: fit-content;
-max-width: fit-content 100%;
-height: fit-content;
-max-height: 200px;
-border: 1px solid white;
-background: black;
-overflow: auto scroll;
-overflow-x: auto;
-scrollbar-width: thin;
+  width: fit-content;
+  max-width: 100%;
+  height: fit-content;
+  max-height: 200px;
+  border: 1px solid white;
+  background: black;
+  overflow: auto scroll;
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding: 5px 5px 5px 5px;
 }
 
 .boxtitle {
-color: black;
-font-size: 18px;
-background: rgb(255,162,0);
-background: linear-gradient(90deg, rgba(255,162,0,1) 0%, rgba(112,220,2,0.5662465669861695) 47%, rgba(25,255,3,0.5942577714679622) 100%);  
+  width: auto;
+  box-sizing: border-box;
+  color: black;
+  font-size: 18px;
+  background: rgb(255, 162, 0);
+  background: linear-gradient(
+    90deg,
+    rgba(255, 162, 0, 1) 0%,
+    rgba(112, 220, 2, 0.5662465669861695) 47%,
+    rgba(25, 255, 3, 0.5942577714679622) 100%
+  );
 }
 
 .collapsible {
@@ -164,7 +175,8 @@ background: linear-gradient(90deg, rgba(255,162,0,1) 0%, rgba(112,220,2,0.566246
 }
 
 /* Add a background color to the button if it is clicked on (add the .active class with JS), and when you move the mouse over it (hover) */
-.active, .collapsible:hover {
+.active,
+.collapsible:hover {
   background-color: #70dc02;
 }
 
@@ -174,11 +186,11 @@ background: linear-gradient(90deg, rgba(255,162,0,1) 0%, rgba(112,220,2,0.566246
   display: none;
   overflow: hidden;
   background-color: transparent;
-  max-width: auto;
+  max-width: 100%;
 }
 
 .collapsible:after {
-  content: '►';
+  content: "►";
   font-size: 13px;
   color: black;
   float: right;
@@ -195,11 +207,11 @@ background: linear-gradient(90deg, rgba(255,162,0,1) 0%, rgba(112,220,2,0.566246
   width: 310px;
   position: fixed;
   top: 0;
-  background-color: rgba(0,0,0,.95);
+  background-color: rgba(0, 0, 0, 0.95);
   overflow-x: hidden;
   padding: 30px 10px 10px 10px;
   border-right: 5px solid #fff;
-  font-family: 'Century Gothic', sans-serif;
+  font-family: "Century Gothic", sans-serif;
   font-size: 13px;
   color: #6add38;
 }
@@ -207,13 +219,15 @@ background: linear-gradient(90deg, rgba(255,162,0,1) 0%, rgba(112,220,2,0.566246
 .sidenav a {
   color: #6add38;
   font-size: 13px;
-  text-decoration-line: underline bold;
+  text-decoration: underline;
+  font-weight: bold;
 }
 
 .sidenav a:hover {
   color: #fff;
   font-size: 13px;
-  text-decoration-line: underline bold;
+  text-decoration: underline;
+  font-weight: bold;
 }
 
 .sidenav a:visited {
@@ -222,34 +236,78 @@ background: linear-gradient(90deg, rgba(255,162,0,1) 0%, rgba(112,220,2,0.566246
   text-decoration-line: line-through;
 }
 
-.sticker, .irl {
-  max-height:50%;
-  max-width:50%;
-}
-
-.tg  {
-  border-collapse:collapse;
-border-spacing:0;
+.tg {
+  border-collapse: collapse;
+  border-spacing: 0;
 }
 
 .tg td {
-  border-color:black;border-style:solid;border-width:1px;
-  overflow:hidden;padding:10px 5px;word-break:normal;
-  }
+  border-color: black;
+  border-style: solid;
+  border-width: 1px;
+  overflow: hidden;
+  padding: 10px 5px;
+  word-break: normal;
+}
 .tg th {
-  border-color:black;border-style:solid;border-width:1px;
-  font-weight:normal;overflow:hidden;padding:10px 5px;word-break:normal;
-  }
-  
-.tg .tg-0lax{
-  text-align:left;vertical-align:top
-  }
+  border-color: black;
+  border-style: solid;
+  border-width: 1px;
+  font-weight: normal;
+  overflow: hidden;
+  padding: 10px 5px;
+  word-break: normal;
+}
+
+.tg .tg-0lax {
+  text-align: left;
+  vertical-align: top;
+}
+
+/* DYNAMIC PHOTO GRID*/
+/* 1. The Flexbox Container */
+.photo-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px; /* Space between photos */
+}
+
+/* 2. Individual Photo Wrapper */
+.photo-item {
+  position: relative;
+  overflow: hidden;
+  /* Smooth transition when items shift or resize */
+  transition:
+    flex-basis 0.2s ease,
+    transform 0.2s ease;
+}
+
+.photo-item img {
+  display: block;
+  width: auto;
+  height: auto;
+  object-fit: cover;
+}
+
+/* 3. Prevents the last row from stretching awkwardly if it only has 1 or 2 photos */
+.photo-grid::after {
+  content: "";
+  flex-grow: 999999999;
+}
 
 /* flex stuff */
 @media only screen and (max-width: 800px) {
- #flex {
- flex-wrap: wrap;
- .tg {width: auto !important;}
- .tg col {width: auto !important;}
- .tg-wrap {overflow-x: auto;-webkit-overflow-scrolling: touch;
- }
+  #flex {
+    flex-wrap: wrap;
+    .tg {
+      width: auto !important;
+    }
+    .tg col {
+      width: auto !important;
+    }
+    .tg-wrap {
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+  }
+}
